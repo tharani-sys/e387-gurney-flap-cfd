@@ -1,0 +1,7 @@
+*.cas.h5
+*.dat.h5
+*.msh
+run_*/
+__pycache__/
+*.out
+*.trn
