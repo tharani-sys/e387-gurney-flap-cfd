@@ -16,7 +16,7 @@ Full write-up: [`report/E387_CFD_Portfolio_Phase1_Phase2.pdf`](report/E387_CFD_P
 ## Part B: Gurney flap study
 - 25 steady runs: 2, 4 and 6 deg; flap heights 2-30 mm (0.2-3% chord); flap thickness fixed at 5 mm (0.5% chord).
 - Results are reported only as percentage change from the clean airfoil on the same mesh type.
-- Lift rose by 8.5% to 86.9% and drag by 10% to 316%, so **L/D fell in all 22 flapped cases (-1.5% to -55.1%)**. No tested flap improved L/D in this set-up.
+- Lift rise by 8.5% to 86.9% and drag by 10% to 316%, so **L/D fell in all 22 flapped cases (-1.5% to -55.1%)**. No tested flap improved L/D in this set-up.
 - Gaussian-process surrogate (25 runs): leave-one-out mean absolute error CL 1.0%, CD 2.1%, L/D 2.1%.
 
 | Flap height (mm) | 2 | 5 | 10 | 20 | 30 |
